@@ -1,0 +1,32 @@
+const PROJECTS = [
+  {
+    title: "Auditor's Ground",
+    image: "assets/images/project-placeholder.svg",
+    description: "My very first convenience app, built to make encoding class audits easier.",
+    technologies: ["CLI", "Automation"],
+    role: "Full-stack developer. I developed the whole app.",
+    features: ["Autofill", "Automated summaries"],
+    github: "https://github.com/Just1n3ja3/Auditor-s-Grounds",
+    demo: "",
+  },
+  {
+    title: "Ellie",
+    image: "assets/images/ellie.png",
+    description: "Your money has answers. You just need to ask. Meet Ellie, your AI-powered PayPal companion that turns financial data into meaningful insights through conversation.",
+    technologies: ["AI", "Automation","PayPal API"],
+    role: "Backend Developer, Specilized in API Calling and  business logic.",
+    features: ["AI Companion", "Automated summaries", "Screen Capture"],
+    github: "https://github.com/Zelycx/PayPal-Hackathon",
+    demo: "",
+  },
+  {
+    title: "Overseer",
+    image: "assets/images/Overseer.jpg",
+    description: "Overseer combines on-device and cloud AI to help students manage tasks, schedules, and learning materials in one intelligent, privacy-focused workspace",
+    technologies: ["AI", "Automation","Google Integrations"],
+    role: "Backend Developer, Specilized in API Calling and  business logic.",
+    features: ["Ofline and Online AI", "Task Scheduler"],
+    github: "https://github.com/Zelycx/Overseer",
+    demo: "",
+  },
+];
