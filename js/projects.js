@@ -1,7 +1,7 @@
 const PROJECTS = [
   {
     title: "Auditor's Ground",
-    image: "assets/images/project-placeholder.svg",
+    image: "assets/images/AuditGround.png",
     description: "My very first convenience app, built to make encoding class audits easier.",
     technologies: ["CLI", "Automation"],
     role: "Full-stack developer. I developed the whole app.",
