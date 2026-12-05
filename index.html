@@ -4,19 +4,20 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title> Justine | AppSec Engineer</title>
-  <meta name="description" content="[Short description of who you are and what you do]">
+  <meta name="description" content="Justine Jae S. Bongalos is an aspiring application security engineer and IT student specializing in cybersecurity, backend development, and networking.">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="[Justine Jae S. Bongalos] | Portfolio">
-  <meta property="og:description" content="[Short description]">
-  <meta property="og:url" content="https://your-domain.example/">
-  <meta property="og:image" content="https://your-domain.example/assets/images/og-image.jpg">
+  <meta property="og:title" content="Justine Jae S. Bongalos | Portfolio">
+  <meta property="og:description" content="Aspiring AppSec Engineer and IT student portfolio.">
+  <meta property="og:url" content="https://just1n3ja3.github.io/Portfolio/">
+  <meta property="og:image" content="assets/images/pfp.jpg">
 
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
   <a href="#main" class="skip-link">Skip to content</a>
 
   <!-- ========== NAVIGATION ========== -->
@@ -32,6 +33,7 @@
         <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
@@ -41,60 +43,51 @@
 
     <!-- ========== HERO ========== -->
     <section id="home" class="hero" aria-labelledby="hero-title">
-      <p>Hello, I'm</p>
-      <h1 id="hero-title">Justine Jae</h1>
-      <p class="hero-role">Bachelor of Science in information Technology / Aspiring Appsec Engineer</p>
-      <p>An aspiring AppSec Engineer / Red Hat Engineer [mostly Cybersecurity Related], that keeps every app I do secure and protected from any malicious intent.</p>
+      <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow"><span></span>Hello, I'm</p>
+        <h1 id="hero-title">Justine Jae <span>Bongalos</span></h1>
+        <p class="hero-role">Aspiring AppSec Engineer</p>
+        <p class="hero-summary">Bachelor of Science in Information Technology student focused on cybersecurity, application security, Linux, networking, and backend development.</p>
 
-      <a href="#projects" class="btn btn-primary">View My Projects</a>
-      <!-- Add your resume at this path -->
-      <a href="assets/documents/resume.pdf" class="btn btn-secondary" download>Download My Resume</a>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View My Projects</a>
+          <a href="assets/documents/resume.pdf" class="btn btn-secondary" download aria-disabled="true">Resume coming soon</a>
+        </div>
 
-      <ul class="social-links">
-        <li><a href="https://github.com/Just1n3ja3" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-        <li><a href="https://www.instagram.com/ju5tn13?evlk=YW5hMzJ1NXFmNmNo" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-      </ul>
+        <ul class="social-links" aria-label="Social profiles">
+          <li><a href="https://github.com/Just1n3ja3" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a></li>
+          <li><a href="https://www.instagram.com/ju5tn13" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">Instagram</a></li>
+        </ul>
+      </div>
 
-      <img src="assets/images/pfp.jpg" alt="Portrait of [Your Full Name]" width="400" height="400">
+      <div class="hero-portrait">
+        <div class="portrait-ring"><img src="assets/images/pfp.jpg" alt="Portrait of Justine Jae Bongalos" width="400" height="400"></div>
+      </div>
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section"><span></span></a>
     </section>
 
     <!-- ========== ABOUT ========== -->
-    <section id="about" aria-labelledby="about-title">
+    <section id="about" class="section-shell" aria-labelledby="about-title">
       <h2 id="about-title">About Me</h2>
-      <p>
-          An open-minded and curious individual with a strong interest in personal growth, continuous learning, and self-development. Someone who values the opportunity to explore new skills, gain knowledge, and develop a better understanding of the world through experience and persistence.
-
-          With a willingness to learn and an openness to new challenges, I believe that growth comes from curiosity, adaptability, and the determination to improve. I approach unfamiliar situations with a learner's mindset, recognizing that every challenge presents an opportunity to develop new abilities and broaden my perspective.
-
-          I value continuous improvement, practical learning, and the importance of building skills that can contribute to future personal and professional opportunities. My goal is to keep growing, discover my strengths, and build a meaningful path toward long-term success.
-
-          I believe that being a beginner is not a weakness, but the starting point of every meaningful achievement. What matters most is the willingness to learn, the courage to try, and the determination to keep moving forward.</p>
-
-      <h3>Educational Background</h3>
-      <p>Currently enrolled as 2nd year Bachelor of Science in Information Technology at Polytechnic University of the Philippines San Pedro Campus.</p>
-
-      <h3>Career Interests and Goals</h3>
-      <p>My interest mostly leans at Cybersecurity related fields and networking but i aim ot be a professional AppSec Engineer since i like creating and destroying things and recreating it stronger based on how i destroyed it.</p>
-
-      <h3>Strengths</h3>
-      <ul>
-        <li>Strong Logic</li>
-        <li>Fast Learner</li>
-        <li>Adaptability and Flexibility</li>
-      </ul>
-
-      <h3>Areas of Specialization</h3>
-      <ul>
-        <li>App Security [Appsec]</li>
-        <li>Linux Filesystem</li>
-        <li>Bash/Powershell</li>
-        <li>Networking</li>
-        <li>Backend (Specially in API calling)</li>
-      </ul>
+      <div class="about-grid">
+        <div class="about-copy">
+          <p>I am an open-minded and curious individual with a strong interest in personal growth, continuous learning, and self-development.</p>
+          <p>I approach unfamiliar situations with a learner's mindset, recognizing that every challenge is an opportunity to develop new abilities and broaden my perspective.</p>
+          <p>I value continuous improvement, practical learning, and building skills that contribute to meaningful personal and professional opportunities.</p>
+        </div>
+        <div class="about-cards">
+          <article class="info-card"><span class="info-label">Education</span><h3>BS Information Technology</h3><p>Polytechnic University of the Philippines, San Pedro Campus</p></article>
+          <article class="info-card"><span class="info-label">Career Goal</span><h3>Professional AppSec Engineer</h3><p>Cybersecurity, networking, and building stronger applications through security testing.</p></article>
+          <article class="info-card"><span class="info-label">Core Strengths</span><ul><li>Strong Logic</li><li>Fast Learner</li><li>Adaptability</li></ul></article>
+          <article class="info-card"><span class="info-label">Specializations</span><ul><li>Application Security</li><li>Linux</li><li>Bash / PowerShell</li><li>Networking</li><li>Backend & API Calling</li></ul></article>
+        </div>
+      </div>
     </section>
 
     <!-- ========== SKILLS ========== -->
-    <section id="skills" aria-labelledby="skills-title">
+    <section id="skills" class="section-shell" aria-labelledby="skills-title">
       <h2 id="skills-title">Technical Skills</h2>
       <div class="skills-grid">
         <article class="skill-card">
@@ -157,15 +150,18 @@
     </section>
 
     <!-- ========== PROJECTS ========== -->
-    <section id="projects" aria-labelledby="projects-title">
+    <section id="projects" class="section-shell" aria-labelledby="projects-title">
       <h2 id="projects-title">Projects</h2>
+      <div class="project-filters" aria-label="Filter projects">
+        <button type="button" class="filter-btn active" data-filter="All" aria-pressed="true">All</button>
+      </div>
       <!-- Cards will be rendered here from js/projects.js -->
       <div id="projects-grid" class="projects-grid"></div>
       <noscript><p>Please enable JavaScript to view the projects.</p></noscript>
     </section>
 
     <!-- ========== ACHIEVEMENTS ========== -->
-    <section id="achievements" aria-labelledby="achievements-title">
+    <section id="achievements" class="section-shell" aria-labelledby="achievements-title">
       <h2 id="achievements-title">Achievements and Certifications</h2>
       <article class="achievement-card">
         <h3>CodeSpark Hackathon</h3>
@@ -180,7 +176,7 @@
     </section>
 
     <!-- ========== EDUCATION ========== -->
-    <section id="education" aria-labelledby="education-title">
+    <section id="education" class="section-shell" aria-labelledby="education-title">
       <h2 id="education-title">Education</h2>
       <ol class="timeline">
         <li>
@@ -192,24 +188,24 @@
         <li>
           <h3>Senior High School</h3>
           <p>Pacita Complex Senior High School</p>
-          <p>Relevant coursework: Caulculus, Physics</p>
+          <p>Relevant coursework: Calculus, Physics</p>
           <p>Notable achievements: 2x With Honors, Conduct Awardee</p>
         </li>
       </ol>
     </section>
 
     <!-- ========== CONTACT ========== -->
-    <section id="contact" aria-labelledby="contact-title">
+    <section id="contact" class="section-shell" aria-labelledby="contact-title">
       <h2 id="contact-title">Contact</h2>
-      <ul>
-        <li>Email: <a href="bongj4083@gmail.com">bongj4083@gmail.com</a></li>
-        <li>Social: <a href="https://www.facebook.com/profile.php?id=61590042690091" target="_blank" rel="noopener noreferrer"> Justine Jae</a></li>
-        <li>Github: <a href="https://github.com/Just1n3ja3" target="_blank" rel="noopener noreferrer">Just1n3ja3</a></li>
-        <li>Laguna, Philippines</li>
-      </ul>
+      <div class="contact-layout">
+        <aside class="contact-details" aria-label="Contact information">
+          <article class="contact-card"><span>Email</span><a href="mailto:bongj4083@gmail.com">bongj4083@gmail.com</a></article>
+          <article class="contact-card"><span>GitHub</span><a href="https://github.com/Just1n3ja3" target="_blank" rel="noopener noreferrer">Just1n3ja3</a></article>
+          <article class="contact-card"><span>Facebook</span><a href="https://www.facebook.com/profile.php?id=61590042690091" target="_blank" rel="noopener noreferrer">Justine Jae</a></article>
+          <article class="contact-card"><span>Location</span><p>Laguna, Philippines</p></article>
+        </aside>
 
-      <!-- SETUP: create a form at formspree.io, replace YOUR_FORM_ID,
-           then remove "disabled" from the submit button. -->
+      <!-- Messages are delivered through the configured Formspree endpoint. -->
       <form id="contact-form" action="https://formspree.io/f/xoewaydr" method="POST">
         <label for="name">Full Name</label>
         <input type="text" id="name" name="name" autocomplete="name" required>
@@ -229,23 +225,28 @@
         <button type="submit" disabled>Send Message</button>
         <p id="form-status" role="status" aria-live="polite">The contact form is not yet connected. Please use email.</p>
       </form>
+      </div>
     </section>
   </main>
 
   <!-- ========== FOOTER ========== -->
   <footer class="site-footer">
-    <p>&copy; <span id="year"></span> [Your Full Name]. All rights reserved.</p>
+    <p>&copy; <span id="year"></span> Justine Jae S. Bongalos. All rights reserved.</p>
     <nav aria-label="Footer">
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
     <ul class="social-links">
-      <li><a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-      <li><a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      <li><a href="https://github.com/Just1n3ja3" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a></li>
+      <li><a href="https://www.instagram.com/ju5tn13" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">Instagram</a></li>
     </ul>
-    <a href="#home" class="back-to-top">Back to top</a>
   </footer>
+  <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top">&uarr;</button>
+  <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
+    <button type="button" class="modal-close" aria-label="Close project details">&times;</button>
+    <div class="modal-content"></div>
+  </dialog>
 
   <script src="js/projects.js" defer></script>
   <script src="js/script.js" defer></script>
