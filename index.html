@@ -3,249 +3,380 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title> Jus | AppSec Engineer</title>
-  <meta name="description" content="Justine Jae S. Bongalos is an aspiring application security engineer and IT student specializing in cybersecurity, backend development, and networking.">
+  <title>Jus | Appsec Eng.</title>
+  <meta name="description" content="Appsec Eng">
+  <meta name="theme-color" content="#05070c">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Justine Jae S. Bongalos | Portfolio">
-  <meta property="og:description" content="Aspiring AppSec Engineer and IT student portfolio.">
-  <meta property="og:url" content="https://just1n3ja3.github.io/Portfolio/">
-  <meta property="og:image" content="assets/images/pfp.jpg">
+  <meta property="og:title" content="Jus | Portfolio">
+  <meta property="og:description" content="my personal portfolio">
+  <meta property="og:url" content="https://just1n3ja3.github.io">
+  <meta property="og:image" content="https://just1n3ja3.github.io/assets/images/og-image.jpg">
 
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap">
   <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <div class="scroll-progress" aria-hidden="true"><span></span></div>
   <a href="#main" class="skip-link">Skip to content</a>
+  <header class="panel">
+    <div class="panel-inner">
+      <a href="#home" class="logo"><span aria-hidden="true">&gt;_</span> ju5t1n3</a>
 
-  <!-- ========== NAVIGATION ========== -->
-  <header class="site-header">
-    <nav class="navbar" aria-label="Primary">
-      <a href="#home" class="logo">JUS</a>
-      <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false">
-        Menu
-      </button>
-      <ul id="nav-menu" class="nav-menu">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#achievements">Achievements</a></li>
-        <li><a href="#education">Education</a></li>
-        <li><a href="#contact">Contact</a></li>
+      <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false">Menu</button>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul id="nav-menu" class="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <time id="clock" class="clock"></time>
+
+      <ul class="tray">
+        <li><a href="https://github.com/Just1n3ja3" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a></li>
+          <li><a href="https://www.instagram.com/ju5tn13" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">Instagram</a></li>
       </ul>
-    </nav>
+    </div>
   </header>
 
   <main id="main">
-
-    <!-- ========== HERO ========== -->
     <section id="home" class="hero" aria-labelledby="hero-title">
-      <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
-      <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
-      <div class="hero-content">
-        <h1 id="hero-title">Justine Jae <span>Bongalos</span></h1>
-        <p class="hero-role">Aspiring AppSec Engineer</p>
-        <p class="hero-summary">Bachelor of Science in Information Technology student focused on cybersecurity, application security, Linux, networking, and backend development.</p>
-
-        <div class="hero-actions">
-          <a href="#projects" class="btn btn-primary">View My Projects</a>
-          <a href="assets/documents/resume.pdf" class="btn btn-secondary" download aria-disabled="true">Resume coming soon</a>
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-spacer"></span>
+          <span class="term-title">ju5t1n3@portfolio: ~</span>
+          <span class="term-ctrl" aria-hidden="true"><span>&ndash;</span><span>&#9633;</span><span class="x">&times;</span></span>
         </div>
+        <div class="term-body">
+          <div class="hero-grid">
+            <div class="hero-text">
+              <p class="cmd"><span class="ps1" aria-hidden="true"><span class="u">ju5t1n3@portfolio</span><span class="d">:</span><span class="p">~</span><span class="d">$</span></span> <span class="cmd-text" aria-hidden="true">whoami</span></p>
+              <p class="greet">yo!, I'm</p>
+              <h1 id="hero-title" class="name">Justine</h1>
+              <p class="role">
+                <span class="sr-only">[Appsec / Backend Engineer]</span>
+                <span aria-hidden="true">&gt; <span class="typed">[Appsec / Backend Engineer]</span><span class="caret"></span></span>
+              </p>
+              <p class="intro">A BSIT student focused on Cybsersecurity and Backend Development</p>
 
-        <ul class="social-links" aria-label="Social profiles">
-          <li><a href="https://github.com/Just1n3ja3" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a></li>
-          <li><a href="https://www.instagram.com/ju5tn13" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">Instagram</a></li>
-        </ul>
-      </div>
+              <p class="cmd"><span class="ps1" aria-hidden="true"><span class="u">ju5t1n3@portfolio</span><span class="d">:</span><span class="p">~</span><span class="d">$</span></span> <span class="cmd-text" aria-hidden="true">ls ./links</span></p>
+              <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View My Projects</a>
+                <!-- Add your resume at this path, then set resumeAvailable in js/script.js -->
+                <a href="assets/documents/resume.pdf" class="btn btn-secondary" download>Download My Resume</a>
+              </div>
+              <ul class="social-links">
+                <li><a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/your-username" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+              </ul>
+            </div>
 
-      <div class="hero-portrait">
-        <div class="portrait-ring"><img src="assets/images/pfp.jpg" alt="Portrait of Justine Jae Bongalos" width="400" height="400"></div>
+            <figure class="avatar">
+              <img src="assets/images/pfp.jpg" alt="Portrait of Jus" width="400" height="400">
+              <figcaption>profile.png</figcaption>
+            </figure>
+          </div>
+
+          <!-- Interactive prompt (only shown when JavaScript is on) -->
+          <div class="shell js-only">
+            <div id="shell-log" class="shell-log" aria-live="polite"></div>
+            <form id="shell-form" class="shell-form" autocomplete="off">
+              <span class="ps1" aria-hidden="true"><span class="u">ju5t1n3@portfolio</span><span class="d">:</span><span class="p">~</span><span class="d">$</span></span>
+              <label for="shell-input" class="sr-only">Type a command, for example help</label>
+              <input id="shell-input" type="text" spellcheck="false" autocapitalize="none" autocorrect="off" placeholder="type 'help'">
+            </form>
+          </div>
+        </div>
       </div>
-      <a href="#about" class="scroll-cue" aria-label="Scroll to About section"><span></span></a>
     </section>
-
-    <!-- ========== ABOUT ========== -->
-    <section id="about" class="section-shell" aria-labelledby="about-title">
-      <h2 id="about-title">About Me</h2>
-      <div class="about-grid">
-        <div class="about-copy">
-          <p>I am an open-minded and curious individual with a strong interest in personal growth, continuous learning, and self-development.</p>
-          <p>I approach unfamiliar situations with a learner's mindset, recognizing that every challenge is an opportunity to develop new abilities and broaden my perspective.</p>
-          <p>I value continuous improvement, practical learning, and building skills that contribute to meaningful personal and professional opportunities.</p>
+    <section id="about" aria-labelledby="about-title">
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-spacer"></span>
+          <span class="term-title">ju5t1n3@portfolio: ~/about</span>
+          <span class="term-ctrl" aria-hidden="true"><span>&ndash;</span><span>&#9633;</span><span class="x">&times;</span></span>
         </div>
-        <div class="about-cards">
-          <article class="info-card"><span class="info-label">Education</span><h3>BS Information Technology</h3><p>Polytechnic University of the Philippines, San Pedro Campus</p></article>
-          <article class="info-card"><span class="info-label">Career Goal</span><h3>Professional AppSec Engineer</h3><p>Cybersecurity, networking, and building stronger applications through security testing.</p></article>
-          <article class="info-card"><span class="info-label">Core Strengths</span><ul><li>Strong Logic</li><li>Fast Learner</li><li>Adaptability</li></ul></article>
-          <article class="info-card"><span class="info-label">Specializations</span><ul><li>Application Security</li><li>Linux</li><li>Bash / PowerShell</li><li>Networking</li><li>Backend & API Calling</li></ul></article>
+        <div class="term-body">
+          <h2 id="about-title" class="cmd">
+            <span class="ps1" aria-hidden="true"><span class="u">ju5t1n3@portfolio</span><span class="d">:</span><span class="p">~/about</span><span class="d">$</span></span>
+            <span class="cmd-text" aria-hidden="true">cat about-me.md</span>
+            <span class="sr-only">About Me</span>
+          </h2>
+          <div class="cols">
+            <div>
+              <p class="lead">I am an open-minded and curious individual with a strong interest in personal growth, continuous learning, and self-development.
+                              I approach unfamiliar situations with a learner's mindset, recognizing that every challenge is an opportunity to develop new abilities and broaden my perspective.
+                              I value continuous improvement, practical learning, and building skills that contribute to meaningful personal and professional opportunities.</p>
+
+              <h3>Educational Background</h3>
+              <p>Currently a second-year Bachelor of Science in Information Technology (BSIT) student at the Polytechnic University of the Philippines – San Pedro Campus. A graduate of Pacita Complex Senior High School, where I graduated with honors. Eager to continuously develop my technical knowledge, strengthen my IT skills, and gain valuable experience in the field of technology.</p>
+
+              <h3>Career Interests and Goals</h3>
+              <p>Passionate about Cybersecurity, Backend Development, API Development, and Penetration Testing. Particularly interested in exploring cybersecurity practices, identifying vulnerabilities, and understanding how to build secure backend systems and APIs. Aspiring to become a Cybersecurity Professional, continuously learning and developing the technical skills needed to contribute to the field of information security.</p>
+            </div>
+            <div>
+              <h3>Strengths</h3>
+              <ul class="bullets">
+                <li>Attention to detail</li>
+                <li>Adaptability</li>
+                <li>Fast-Learner</li>
+              </ul>
+
+              <h3>Areas of Specialization</h3>
+              <ul class="bullets">
+                <li>Cybersecurity</li>
+                <li>Appsec</li>
+                <li>Backend Development</li>
+                <li>Web Exploitation</li>
+                <li>Digital Forensics</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ========== SKILLS ========== -->
-    <section id="skills" class="section-shell" aria-labelledby="skills-title">
-      <h2 id="skills-title">Technical Skills</h2>
-      <div class="skills-grid">
-        <article class="skill-card">
-          <h3>Programming Languages</h3>
-          <ul>
-            <li>Python</li>
-            <li>C#</li>
-            <li>C</li>
-            <li>Kotlin</li>
-          </ul>
-        </article>
-        <article class="skill-card">
-          <h3>Cybersecurity</h3>
-          <ul>
-            <li>Cryptography</li>
-            <li>Digital Forensics</li>
-            <li>Web Exploitation</li>
-            <li>Common Pentest Tools</li>
-
-          </ul>
-        </article>
-        <article class="skill-card">
-          <h3>Database Management</h3>
-          <ul>
-            <li>SQL</li>
-            <li>PostgreSQL</li>
-          </ul>
-        </article>
-        <article class="skill-card">
-          <h3>Development Tools</h3>
-          <ul>
-            <li>VS Code</li>
-            <li>Android Studio</li>
-            <li>Claude</li>
-            <li>Codex</li>
-            <li>MS Copilot</li>
-            <li>Google Firebase</li>
-          </ul>
-        </article>
-        <article class="skill-card">
-          <h3>Software and Applications</h3>
-          <ul>
-            <li>App Security</li>
-            <li>Backend</li>
-            <li>Code Reading and Testing</li>
-            <li>Penetration</li>
-          </ul>
-
-        </article>
-        <article class="skill-card">
-          <h3>Soft Skills</h3>
-          <ul>
-            <li>Communication</li>
-            <li>Initiative</li>
-            <li>Flexibility</li>
-            <li>Patience</li>
-          </ul>
-        </article>
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-spacer"></span>
+          <span class="term-title">ju5t1n3@portfolio: ~/skills</span>
+          <span class="term-ctrl" aria-hidden="true"><span>&ndash;</span><span>&#9633;</span><span class="x">&times;</span></span>
+        </div>
+        <div class="term-body">
+          <h2 id="skills-title" class="cmd">
+            <span class="ps1" aria-hidden="true"><span class="u">ju5t1n3@portfolio</span><span class="d">:</span><span class="p">~/skills</span><span class="d">$</span></span>
+            <span class="cmd-text" aria-hidden="true">ls -la</span>
+            <span class="sr-only">Technical Skills</span>
+          </h2>
+          <div class="skills-grid">
+            <article class="skill-card">
+              <h3>programming-languages/</h3>
+              <ul class="tags">
+                <li>C</li>
+                <li>C#</li>
+                <li>C++</li>
+                <li>Python</li>
+                <li>Bash</li>
+                <li>Java</li>
+                <li>ASM</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>Cybersecurity</h3>
+              <ul class="tags">
+                <li>API Calling</li>
+                <li>Cryptography</li>
+                <li>Digital Forensics</li>
+                <li>Reverse Engineering</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>database-management/</h3>
+              <ul class="tags">
+                <li>Google Firebase</li>
+                <li>PostgreSQL</li>
+                <li>SQL</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>development-tools/</h3>
+              <ul class="tags">
+                <li>VS Code</li>
+                <li>Android Studio</li>
+                <li>Bash</li>
+                <li>GitHub</li>
+                <li>Git</li>
+                <li>Firebase</li>
+                <li>Google Cloud</li>
+                <li>Codex</li>
+                <li>Claude</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>software-and-applications/</h3>
+              <ul class="tags">
+                <li>Claude Code</li>
+                <li>Github</li>
+              </ul>
+            </article>
+            <article class="skill-card">
+              <h3>soft-skills/</h3>
+              <ul class="tags">
+                <li>Communication</li>
+                <li>Collaboration</li>
+                <li>Problem Solving</li>
+                <li>Influence</li>
+                <li>Persuasion</li>
+              </ul>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- ========== PROJECTS ========== -->
-    <section id="projects" class="section-shell" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
-      <div class="project-filters" aria-label="Filter projects">
-        <button type="button" class="filter-btn active" data-filter="All" aria-pressed="true">All</button>
+    <section id="projects" aria-labelledby="projects-title">
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-spacer"></span>
+          <span class="term-title">ju5t1n3@portfolio: ~/projects</span>
+          <span class="term-ctrl" aria-hidden="true"><span>&ndash;</span><span>&#9633;</span><span class="x">&times;</span></span>
+        </div>
+        <div class="term-body">
+          <h2 id="projects-title" class="cmd">
+            <span class="ps1" aria-hidden="true"><span class="u">ju5t1n3@portfolio</span><span class="d">:</span><span class="p">~/projects</span><span class="d">$</span></span>
+            <span class="cmd-text" aria-hidden="true">./list-projects.sh</span>
+            <span class="sr-only">Projects</span>
+          </h2>
+          <!-- Cards are rendered here from js/projects.js -->
+          <div id="projects-grid" class="projects-grid"></div>
+          <noscript><p>Please enable JavaScript to view the projects.</p></noscript>
+        </div>
       </div>
-      <!-- Cards will be rendered here from js/projects.js -->
-      <div id="projects-grid" class="projects-grid"></div>
-      <noscript><p>Please enable JavaScript to view the projects.</p></noscript>
     </section>
 
-    <!-- ========== ACHIEVEMENTS ========== -->
-    <section id="achievements" class="section-shell" aria-labelledby="achievements-title">
-      <h2 id="achievements-title">Achievements and Certifications</h2>
-      <article class="achievement-card">
-        <h3>CodeSpark Hackathon</h3>
-        <p>Explicit-PUP San Pedro · <time>March 22, 2026</time></p>
-        <p>2nd Runner Up</p>
-      </article>
-      <article class="achievement-card">
-        <h3>UMAK-ITSO Cybersecurity Category</h3>
-        <p>University of Makati <time>November 8, 2026</time></p>
-        <p>9th out of 59 Universities</p>
-      </article>
+    <section id="achievements" aria-labelledby="achievements-title">
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-spacer"></span>
+          <span class="term-title">ju5t1n3@portfolio: ~/achievements</span>
+          <span class="term-ctrl" aria-hidden="true"><span>&ndash;</span><span>&#9633;</span><span class="x">&times;</span></span>
+        </div>
+        <div class="term-body">
+          <h2 id="achievements-title" class="cmd">
+            <span class="ps1" aria-hidden="true"><span class="u">ju5t1n3@portfolio</span><span class="d">:</span><span class="p">~/achievements</span><span class="d">$</span></span>
+            <span class="cmd-text" aria-hidden="true">cat certifications.log</span>
+            <span class="sr-only">Achievements and Certifications</span>
+          </h2>
+          <article class="achievement-card">
+            <h3>Cyberthreat Management</h3>
+            <p class="meta-line">[Cisco] &middot; <time>[5/06/2026]</time></p>
+            <p>Cisco verifies the earner of this badge successfully completed the Cyber Threat Management course. The holder of this student-level credential is familiar with cybersecurity policies and governance to ensure an organization complies with ethics standards and legal and regulatory frameworks. They understand how to do a network vulnerability assessment and create a risk management plan, as well as post-incident response.</p>
+            <p><a href="https://www.credly.com/badges/0894915e-23d3-4df0-a186-a5c161b5ec5a" target="_blank" rel="noopener noreferrer">View badge / verify certificate</a></p>
+          </article>
+          <article class="achievement-card">
+            <h3>2nd Runner Up #HackLaguna</h3>
+            <p class="meta-line">[Sir Lawrence & #HackLaguna Group] &middot; <time>[11/14/2026]</time></p>
+            <p>2nd Hackathon wherein i got grouped with unfamiliar faces because of the team shuffle</p>
+            <p><a href="https://github.com/JosephEmmanuelBabas/CommonTables" target="_blank" rel="noopener noreferrer">Project Link / Repo</a></p>
+          </article>
+          <article class="achievement-card">
+            <h3>ITSO UMAK 9th place in CTF</h3>
+            <p class="meta-line">[University of Makati] &middot; <time>[11/04/2026]</time></p>
+            <p>2nd Hackathon wherein i got grouped with unfamiliar faces because of the team shuffle</p>
+          </article>
+          <article class="achievement-card">
+            <h3>2nd Runner Up Codespark Hackathon</h3>
+            <p class="meta-line">[Explicit] &middot; <time>[3/2026]</time></p>
+            <p>My very first hackathon wherein we will solve certain problems locally.</p>
+            <p><a href="https://github.com/BastiAutoplay/ESC-Route" target="_blank" rel="noopener noreferrer">Project Link / Repo</a></p>
+          </article>
+
+        </div>
+      </div>
     </section>
 
-    <!-- ========== EDUCATION ========== -->
-    <section id="education" class="section-shell" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <ol class="timeline">
-        <li>
-          <h3>Bachelor of Science in Information Technology</h3>
-          <p>Polytechnic University of the Philippines</p>
-          <p>Relevant coursework: Programming, Operating Systems, Data Communications and Networking</p>
-          <p>Notable achievements: CodeSpark Hackathon 2nd Runner Up, ITSO-UMAK CTF 9th place</p>
-        </li>
-        <li>
-          <h3>Senior High School</h3>
-          <p>Pacita Complex Senior High School</p>
-          <p>Relevant coursework: Calculus, Physics</p>
-          <p>Notable achievements: 2x With Honors, Conduct Awardee</p>
-        </li>
-      </ol>
+    <section id="education" aria-labelledby="education-title">
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-spacer"></span>
+          <span class="term-title">ju5t1n3@portfolio: ~/education</span>
+          <span class="term-ctrl" aria-hidden="true"><span>&ndash;</span><span>&#9633;</span><span class="x">&times;</span></span>
+        </div>
+        <div class="term-body">
+          <h2 id="education-title" class="cmd">
+            <span class="ps1" aria-hidden="true"><span class="u">ju5t1n3@portfolio</span><span class="d">:</span><span class="p">~/education</span><span class="d">$</span></span>
+            <span class="cmd-text" aria-hidden="true">git log --oneline</span>
+            <span class="sr-only">Education</span>
+          </h2>
+          <ol class="timeline">
+            <li>
+              <h3>Bachelor of Science in Information Technology</h3>
+              <p class="meta-line">Polytechnic University of the Philippines &middot; 2025 - Present</p>
+              <p>Relevant coursework: [Programming] [Data Structures and Algorithms] [Data Communication and Networking] [Operating Systems]</p>
+              <p>Notable achievements: [Codespark 2nd Runner Up] [ITSO UMAK 9th Place CTF Category] [President's Lister]</p>
+            </li>
+            <li>
+              <h3>STEM</h3>
+              <p class="meta-line">Pacita Complex Senior High School &middot; 2023 - 2025</p>
+              <p>Relevant coursework: [Calculus] [General Mathematics]</p>
+              <p>Notable achievements: [With Honors] [Conduct Awardee]</p>
+            </li>
+          </ol>
+        </div>
+      </div>
     </section>
 
-    <!-- ========== CONTACT ========== -->
-    <section id="contact" class="section-shell" aria-labelledby="contact-title">
-      <h2 id="contact-title">Contact</h2>
-      <div class="contact-layout">
-        <aside class="contact-details" aria-label="Contact information">
-          <article class="contact-card"><span>Email</span><a href="mailto:bongj4083@gmail.com">bongj4083@gmail.com</a></article>
-          <article class="contact-card"><span>GitHub</span><a href="https://github.com/Just1n3ja3" target="_blank" rel="noopener noreferrer">Just1n3ja3</a></article>
-          <article class="contact-card"><span>Facebook</span><a href="https://www.facebook.com/profile.php?id=61590042690091" target="_blank" rel="noopener noreferrer">Justine Jae</a></article>
-          <article class="contact-card"><span>Location</span><p>Laguna, Philippines</p></article>
-        </aside>
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-spacer"></span>
+          <span class="term-title">ju5t1n3@portfolio: ~/contact</span>
+          <span class="term-ctrl" aria-hidden="true"><span>&ndash;</span><span>&#9633;</span><span class="x">&times;</span></span>
+        </div>
+        <div class="term-body">
+          <h2 id="contact-title" class="cmd">
+            <span class="ps1" aria-hidden="true"><span class="u">ju5t1n3@portfolio</span><span class="d">:</span><span class="p">~/contact</span><span class="d">$</span></span>
+            <span class="cmd-text" aria-hidden="true">./contact.sh</span>
+            <span class="sr-only">Contact</span>
+          </h2>
+          <ul class="contact-list">
+            <li><span class="key">email</span> <a href="bongj4083@gmail.com">bongj4083@gmail.com</a></li>
+            <li><span class="key">linkedin</span> <a href="https://www.instagram.com/ju5tn13" target="_blank" rel="noopener noreferrer">https://www.instagram.com/ju5tn13</a></li>
+            <li><span class="key">github</span> <a href="https://github.com/Just1n3ja3" target="_blank" rel="noopener noreferrer">https://github.com/Just1n3ja3</a></li>
+            <li><span class="key">location</span> [City, Country] (optional)</li>
+          </ul>
 
-      <!-- Messages are delivered through the configured Formspree endpoint. -->
-      <form id="contact-form" action="https://formspree.io/f/xoewaydr" method="POST">
-        <label for="name">Full Name</label>
-        <input type="text" id="name" name="name" autocomplete="name" required>
+          <p class="cmd form-cmd"><span class="ps1" aria-hidden="true"><span class="u">ju5t1n3@portfolio</span><span class="d">:</span><span class="p">~/contact</span><span class="d">$</span></span> <span class="cmd-text" aria-hidden="true">./send-message.sh</span></p>
 
-        <label for="email">Email Address</label>
-        <input type="email" id="email" name="email" autocomplete="email" required>
+          <form id="contact-form" action="https://formspree.io/f/xoewaydr" method="POST">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
 
-        <label for="subject">Subject</label>
-        <input type="text" id="subject" name="subject" required>
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
 
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="6" required></textarea>
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" required>
 
-        <!-- Spam honeypot: keep hidden -->
-        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
 
-        <button type="submit" disabled>Send Message</button>
-        <p id="form-status" role="status" aria-live="polite">The contact form is not yet connected. Please use email.</p>
-      </form>
+            <!-- Spam honeypot: keep hidden -->
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" hidden>
+
+            <button type="submit" disabled>Send Message</button>
+            <p id="form-status" role="status" aria-live="polite">The contact form is not yet connected. Please use email.</p>
+          </form>
+        </div>
       </div>
     </section>
   </main>
-
-  <!-- ========== FOOTER ========== -->
   <footer class="site-footer">
-    <p>&copy; <span id="year"></span> Justine Jae S. Bongalos. All rights reserved.</p>
+    <p>&copy; <span id="year"></span> Ju5t1n3_Ja3. All rights reserved.</p>
     <nav aria-label="Footer">
       <a href="#about">About</a>
       <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
     <ul class="social-links">
-      <li><a href="https://github.com/Just1n3ja3" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">GitHub</a></li>
-      <li><a href="https://www.instagram.com/ju5tn13" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">Instagram</a></li>
+      <li><a href="https://github.com/Just1n3ja3" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      <li><a href="https://www.instagram.com/ju5tn13" target="_blank" rel="noopener noreferrer">Instagram</a></li>
     </ul>
+    <a href="#home" class="back-to-top">cd ~ &uarr; Back to top</a>
   </footer>
-  <button type="button" class="back-to-top" aria-label="Back to top" title="Back to top">&uarr;</button>
-  <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
-    <button type="button" class="modal-close" aria-label="Close project details">&times;</button>
-    <div class="modal-content"></div>
-  </dialog>
 
   <script src="js/projects.js" defer></script>
   <script src="js/script.js" defer></script>
